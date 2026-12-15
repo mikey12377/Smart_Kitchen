@@ -36,6 +36,8 @@
 
 技术关键词：STM32F407 / FreeRTOS / LVGL / MQ-2 / AT 指令 / 华为云 IoTDA / MQTT / 微信小程序
 
+配套小程序仓库：[SmartKitchen_WX](https://github.com/mikey12377/SmartKitchen_WX)
+
 ---
 
 ## 系统组成
