@@ -1,0 +1,23 @@
+# 本地备份（含真实配置，不要提交）
+.dsh-backup/
+build_check/
+.dsh-office-*/
+
+# Keil 构建产物
+MDK-ARM/Smart_Kitchen/*.o
+MDK-ARM/Smart_Kitchen/*.d
+MDK-ARM/Smart_Kitchen/*.crf
+MDK-ARM/Smart_Kitchen/*.lst
+MDK-ARM/Smart_Kitchen/*.map
+MDK-ARM/Smart_Kitchen/*.htm
+MDK-ARM/Smart_Kitchen/*.axf
+MDK-ARM/Smart_Kitchen/*.hex
+MDK-ARM/Smart_Kitchen/*.bin
+MDK-ARM/Smart_Kitchen/*.build_log.htm
+MDK-ARM/Smart_Kitchen/*.dep
+MDK-ARM/Smart_Kitchen/*.iex
+MDK-ARM/Smart_Kitchen/*._ia
+*.uvguix.*
+*.uvoptx
+.vscode/
+.mxproject
