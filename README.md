@@ -482,7 +482,7 @@ Middlewares/FreeRTOS  FreeRTOS V11.1.0
 
 ---
 
-## 还没做的
+## 后续可以改进的方向
 
 - 显示还没用 DMA + 双缓冲，帧率有提升空间
 - 窗户是开环的，加个限位开关能做位置校准
@@ -494,4 +494,6 @@ Middlewares/FreeRTOS  FreeRTOS V11.1.0
 
 ## 许可
 
-学习/毕设用途。FreeRTOS 和 LVGL 是 MIT 许可，ST 的 HAL 库遵循 ST 的许可。
+本项目仅供学习与毕业设计使用。
+
+第三方组件：FreeRTOS（MIT）、LVGL（MIT）、STM32Cube HAL（BSD-3-Clause）。
