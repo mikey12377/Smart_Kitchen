@@ -486,14 +486,4 @@ Middlewares/FreeRTOS  FreeRTOS V11.1.0
 
 - 显示还没用 DMA + 双缓冲，帧率有提升空间
 - 窗户是开环的，加个限位开关能做位置校准
-- 传感器没做在位检测（ADC 悬空时读数是漂的，但现在不会报故障）
-- 没有 OTA
 - 没做温湿度补偿
-
----
-
-## 许可
-
-本项目仅供学习与毕业设计使用。
-
-第三方组件：FreeRTOS（MIT）、LVGL（MIT）、STM32Cube HAL（BSD-3-Clause）。
